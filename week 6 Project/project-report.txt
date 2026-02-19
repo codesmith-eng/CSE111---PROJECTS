@@ -1,0 +1,63 @@
+Student Project Report
+
+Do the following:
+
+1. In the table below, list the dates, amount of time spent, and
+description of the work that you did on your project. Follow the example
+that is in the first row of the table below. Include the time you spent
+doing any of the following:
+    a. discussing your project with your teacher, tutor, or fellow students
+    b. researching by reading articles and watching applicable videos
+    c. designing your project by drawing diagrams and other applicable documents
+    d. writing experimental code
+    d. writing code for your project
+    e. writing test functions
+    f. debugging your code
+    g. any other activity that helped you complete your project
+
+=============Example====================
+            Time Spent
+   Date       (hours)   Description of Work
+----------  ----------  -------------------------
+2021-12-03      2.5     Wrote two program functions and two test functions
+2021-12-03      .5      Watched video on 
+=============Example====================
+
+
+
+2. In Canvas, submit this completed text file, your Python program, your
+Python test file, and any project data files such as .txt and .csv files and
+link to video walkthrough if needed.
+
+
+
+3. Project Report
+Time Spent on Project
+
+| Date | Time Spent (hours) | Description of Work |
+| ---- | ------------------ | ------------------- |
+
+| 2026-02-10 | 1.5 | I planned the calculator idea and decided to build a GUI calculator using Tkinter. Sketched a simple layout for buttons and display. |
+
+| 2026-02-10 | 1.0 | I watched beginner tutorials on Tkinter (window creation, frames, buttons, and layout using grid). |
+
+| 2026-02-11 | 2.0 | I built the basic calculator window using Tkinter. I created the main window, frame, and button layout. |
+
+| 2026-02-11 | 1.5 | I implemented button functions to insert numbers and operators into the display box. I tested button input behavior. |
+
+| 2026-02-12 | 2.0 | I wrote the evaluation logic using eval() to calculate expressions. I added try/except to handle errors like division by zero. |
+
+| 2026-02-12 | 1.5 | I added backspace and clear button functionality. I tested edge cases for deleting characters safely. |
+
+| 2026-02-13 | 1.5 | I implemented input validation to block invalid keyboard characters and prevent multiple operators in a row. |
+
+| 2026-02-13 | 1.0 | I debugged UI issues and adjusted spacing using grid padding and font settings. |
+
+| 2026-02-14 | 1.0 | I tested different calculations and found issues with decimal outputs (e.g., 6/2 showing 3.0). |
+
+| 2026-02-15 | 1.0 | I fixed formatting so whole numbers don’t show unnecessary decimals while keeping real decimals intact. |
+
+| 2026-02-16 | 1.0 | I did final testing of calculator functions and reviewing the code for readability and comments. |
+
+Total Time Spent: ~15 hours
+

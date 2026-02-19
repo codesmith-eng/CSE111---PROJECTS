@@ -1,0 +1,63 @@
+CSE 111 Proposal for a Student Chosen Program
+
+    (This is a proposal. All proposals are written with our best
+    knowledge at the beginning of a project. As we progress from the
+    beginning to the end of a project, we gain more knowledge, and we
+    change some of our proposed ideas. This is part of completing any
+    project and is fine.  However, we still must write a proposal so
+    that our teachers or supervisors know what we intend to do. Please
+    answer each of the following questions to the best of your
+    knowledge.)
+
+1. What is the title of your program? SmartCalc GUI
+
+2. What real-world problem will your program address or help to solve? This program helps people quickly perform calculations in a simple, user-friendly interface.
+
+3. What will you learn from developing this program?I will learn how to build a graphical interface with buttons, text fields, and labels, how to handle user input, and how to make a program that is easy and practical to use.
+
+4. What Python modules will your program use? tkinter, pytest
+
+    (Some examples are: csv, datetime, functools, matplotlib, math,
+    pandas, pytest, random, requests, and tkinter.)
+
+5. List the names of functions you will need?
+
+Reusable Function
+
+A.  evaluate_expression(expression) — evaluates a math expression passed as a string and returns the result, or "Error" if invalid.
+
+GUI Functions
+
+A.  insert_value(value) — handles a button press and adds the value to the text input box.
+
+B.  backspace() — deletes the last character from the text input box.
+
+C.  validate_input(event) — prevents invalid characters from being entered.
+
+D.  calculate() — gets the current text from the input, calls evaluate_expression(), and displays the result.
+
+E.  set_calculator(cal) — sets up the calculator interface (buttons, input box, and bindings).
+
+Main Function
+
+A.  main() — creates the main Tkinter window and starts the program.
+
+6. List the names of the test functions you will write
+
+Test Functions
+
+A.  test_evaluate_expression() — checks that evaluate_expression() correctly computes valid math expressions and returns "Error" for invalid expressions.
+
+
+    (Remember that the most reusable functions don't get user input and
+    don't print results but instead have parameters and return a result.
+    Functions that get user input and print results are important and do
+    useful work but are not easily reusable.)
+
+    (Remember also that it's hard to test functions that get user input
+    and print results. It's easy to test functions that don't get user
+    input and don't print results but instead have parameters and return
+    a result. Therefore, you should write most of your program functions
+    to have parameters and return a result.)
+
+

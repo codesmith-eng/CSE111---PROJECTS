@@ -1,0 +1,21 @@
+2026-01-08, 100.0, 100.0, 100.0, 82.94Date:2026-01-08, Width:200.0, Ratio:300.0, Diameter:400.0, Volume:4056.42
+Date:2026-01-08, Width:200.0, Ratio:211.0, Diameter:211.0, Volume:1532.94
+Date:2026-01-08,  Width:100.0,   Ratio:100.0,   Diameter:100.0,   Volume:82.94
+Tire Details = Date:2026-01-08,  Width:100.0,   Ratio:100.0,   Diameter:100.0,   Volume:82.94
+As at2026-01-08, Tire details = Width:100.0,   Ratio:100.0,   Diameter:100.0,   Volume:82.94
+As at 2026-01-08, Tire details = Width:100.0,   Ratio:100.0,   Diameter:100.0,   Volume:82.942026-01-08, 100.0, 100.0, 100.0, 82.94
+100.0
+100.0
+2026-01-08, 100.0, 100.0, 100.0, 82.94
+100.0 2026-01-08, 100.0, 100.0, 100.0, 82.94
+  2026-01-08, 100.0, 100.0, 100.0, 82.94
+ 2026-01-08, 100.0, 100.0, 100.0, 82.94
+
+2026-01-08, 100.0, 100.0, 100.0, 82.94
+ As at 2026-01-08,  Tire details = Width:100.0, Ratio:100.0, Diameter:100.0, Volume:82.94
+      As at 2026-01-08,  Tire details = Width:200.0, Ratio:200.0, Diameter:200.0, Volume:1377.27, Client Phone Number
+  As at 2026-01-09,  Tire details = 175.0, 70.0, 14.0, 32.20, 07032073483
+  As at 2026-01-09,  Tire details = Width265.0, 35.0, 19.0, 44.43, Client Number: 07032073483
+  As at 2026-01-09,  Tire details = Width265, Ratio: 35, Diameter: 19, Volume: 44.43, Client Number: 070
+  As at 2026-01-09,  Tire details = Width: 100, Ratio: 100, Diameter: 100, Volume: 82.94, Client Number: 070
+  As at 2026-01-10,  Tire details = Width: 265, Ratio: 35, Diameter: 19, Volume: 44.43, Client Number: 07032073483
